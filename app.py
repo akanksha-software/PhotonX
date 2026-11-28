@@ -155,7 +155,7 @@ def calc_rise_time_ns(
 st.sidebar.title("⚙️ System Parameters")
 
 # 1. Transmitter Settings
-with st.sidebar.expander("1. Transmitter (Unit 4)", expanded=True):
+with st.sidebar.expander("1. Transmitter", expanded=True):
     source_type = st.selectbox("Optical Source", ["DFB Laser", "LED"])
     wavelength_nm = st.selectbox("Wavelength (nm)", [1550, 1310, 850], index=0)
     mod_format = st.radio("Modulation Format", ["NRZ", "RZ"], horizontal=True)
@@ -170,7 +170,7 @@ with st.sidebar.expander("1. Transmitter (Unit 4)", expanded=True):
     t_tx_ns = st.number_input("Tx Rise Time (ns)", value=default_ttx, min_value=0.01, step=0.05)
 
 # 2. Fiber Channel Settings
-with st.sidebar.expander("2. Fiber Channel (Unit 7)", expanded=True):
+with st.sidebar.expander("2. Fiber Channel", expanded=True):
     fiber_type = st.selectbox("Fiber Type", ["Single-Mode Fiber (SMF)", "Multimode Fiber (MMF)"])
     fiber_length_km = st.slider("Link Distance (km)", 1.0, 150.0, 50.0, step=1.0)
 
@@ -200,7 +200,7 @@ with st.sidebar.expander("2. Fiber Channel (Unit 7)", expanded=True):
     safety_margin_db = st.number_input("System Safety Margin (dB)", value=6.0, min_value=0.0, step=0.5)
 
 # 3. Receiver Settings
-with st.sidebar.expander("3. Receiver & Noise (Units 5 & 6)", expanded=True):
+with st.sidebar.expander("3. Receiver & Noise", expanded=True):
     detector_type = st.radio("Photodetector Type", ["APD", "PIN"], horizontal=True)
     ber_label = st.selectbox("Target BER", list(BER_Q_MAP.keys()), index=1)
     Q_target = BER_Q_MAP[ber_label]
