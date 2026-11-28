@@ -274,7 +274,7 @@ snr_actual_db = 10.0 * np.log10(sig_power_a2 / (var_th + var_dk + var_sh))
 # =============================================================================
 # HEADER & TOP VERDICT BANNER
 # =============================================================================
-st.title("📡 Adaptive Optical Fiber Link Feasibility & Receiver Optimization Suite")
+st.title("Adaptive Optical Fiber Link Feasibility & Receiver Optimization Suite")
 st.caption(
     f"Active Configuration: **{source_type}** @ **{wavelength_nm} nm** | **{fiber_type}** ({fiber_length_km:.0f} km) | "
     f"**{bit_rate_gbps:.1f} Gbps {mod_format}** | **{detector_type} Receiver** (R = {R_resp:.3f} A/W)"
